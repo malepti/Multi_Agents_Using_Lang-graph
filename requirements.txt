@@ -1,0 +1,12 @@
+# Core packages
+pandas
+numpy
+
+# Environment variables
+python-dotenv
+
+# Google Gemini API
+google-generativeai
+
+# Optional: better terminal output / debugging
+rich
